@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <title>Electrical schematic: PV-direct heater with SSR chopper, no main battery</title>
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect width="960" height="600" fill="#fff"/>
+  <text x="480" y="28" text-anchor="middle" font-size="18" font-weight="bold">Electrical schematic: PV array feeds the heating element directly (no inverter, no main battery)</text>
+  <text x="480" y="46" text-anchor="middle" fill="#555">Design case: 6 x 550 Wp modules, 3 in series x 2 strings = 3.3 kWp, 126 V / 26 A at STC, cold Voc 155 V</text>
+
+  <!-- PV strings -->
+  <g stroke="#333" stroke-width="1.5" fill="#cde3ff">
+    <rect x="40" y="90" width="50" height="34"/><rect x="40" y="134" width="50" height="34"/><rect x="40" y="178" width="50" height="34"/>
+    <rect x="110" y="90" width="50" height="34"/><rect x="110" y="134" width="50" height="34"/><rect x="110" y="178" width="50" height="34"/>
+  </g>
+  <text x="65" y="112" text-anchor="middle" font-size="11">550 W</text><text x="65" y="156" text-anchor="middle" font-size="11">550 W</text><text x="65" y="200" text-anchor="middle" font-size="11">550 W</text>
+  <text x="135" y="112" text-anchor="middle" font-size="11">550 W</text><text x="135" y="156" text-anchor="middle" font-size="11">550 W</text><text x="135" y="200" text-anchor="middle" font-size="11">550 W</text>
+  <text x="100" y="236" text-anchor="middle" font-size="12">string A</text>
+  <text x="100" y="250" text-anchor="middle" font-size="12">string B</text>
+  <text x="100" y="268" text-anchor="middle" font-size="11" fill="#555">tilt 10-15 deg south, 1.5 m off</text>
+  <text x="100" y="282" text-anchor="middle" font-size="11" fill="#555">the ground, cleaned weekly</text>
+  <!-- string wires -->
+  <line x1="90" y1="100" x2="200" y2="100" stroke="#c00" stroke-width="2"/>
+  <line x1="160" y1="100" x2="200" y2="100" stroke="#c00" stroke-width="2"/>
+  <line x1="90" y1="205" x2="200" y2="205" stroke="#00c" stroke-width="2"/>
+  <line x1="160" y1="205" x2="200" y2="205" stroke="#00c" stroke-width="2"/>
+
+  <!-- string fuses -->
+  <rect x="200" y="92" width="36" height="16" fill="#fff" stroke="#333"/>
+  <text x="218" y="104" text-anchor="middle" font-size="10">20 A</text>
+  <text x="218" y="84" text-anchor="middle" font-size="11">string fuses (gPV)</text>
+  <line x1="236" y1="100" x2="300" y2="100" stroke="#c00" stroke-width="2"/>
+  <line x1="200" y1="205" x2="300" y2="205" stroke="#00c" stroke-width="2"/>
+
+  <!-- DC isolator -->
+  <rect x="300" y="80" width="70" height="145" fill="#f4f4f4" stroke="#333" stroke-width="1.5"/>
+  <text x="335" y="70" text-anchor="middle" font-size="12">DC isolator</text>
+  <text x="335" y="150" text-anchor="middle" font-size="11">2-pole</text>
+  <text x="335" y="164" text-anchor="middle" font-size="11">250 V DC</text>
+  <text x="335" y="178" text-anchor="middle" font-size="11">32 A</text>
+  <line x1="305" y1="100" x2="330" y2="90" stroke="#333" stroke-width="2"/>
+  <line x1="305" y1="205" x2="330" y2="195" stroke="#333" stroke-width="2"/>
+  <line x1="370" y1="100" x2="430" y2="100" stroke="#c00" stroke-width="2"/>
+  <line x1="370" y1="205" x2="560" y2="205" stroke="#00c" stroke-width="2"/>
+
+  <!-- DC contactor -->
+  <rect x="430" y="80" width="70" height="42" fill="#f4f4f4" stroke="#333" stroke-width="1.5"/>
+  <text x="465" y="70" text-anchor="middle" font-size="12">DC contactor</text>
+  <text x="465" y="98" text-anchor="middle" font-size="10">200 V / 40 A</text>
+  <text x="465" y="112" text-anchor="middle" font-size="10">12 V coil</text>
+  <line x1="500" y1="100" x2="560" y2="100" stroke="#c00" stroke-width="2"/>
+
+  <!-- SSR -->
+  <rect x="560" y="75" width="80" height="50" fill="#f4f4f4" stroke="#333" stroke-width="1.5"/>
+  <text x="600" y="66" text-anchor="middle" font-size="12">DC solid-state relay</text>
+  <text x="600" y="95" text-anchor="middle" font-size="10">MOSFET, 200 V DC</text>
+  <text x="600" y="108" text-anchor="middle" font-size="10">60 A, on heatsink</text>
+  <text x="600" y="120" text-anchor="middle" font-size="10">3-32 V control</text>
+  <line x1="640" y1="100" x2="720" y2="100" stroke="#c00" stroke-width="2"/>
+
+  <!-- element -->
+  <path d="M720 100 l10 0 l5 -10 l10 20 l10 -20 l10 20 l10 -20 l10 20 l10 -20 l10 20 l5 -10 l10 0" fill="none" stroke="#a01000" stroke-width="3"/>
+  <line x1="830" y1="100" x2="860" y2="100" stroke="#a01000" stroke-width="3"/>
+  <line x1="860" y1="100" x2="860" y2="205" stroke="#00c" stroke-width="2"/>
+  <line x1="560" y1="205" x2="860" y2="205" stroke="#00c" stroke-width="2"/>
+  <text x="775" y="80" text-anchor="middle" font-size="12">Kanthal A-1 element, 7.7 ohm hot</text>
+  <text x="775" y="135" text-anchor="middle" font-size="11">2 coils in series, ~1.4-2.9 kW</text>
+
+  <!-- earth -->
+  <line x1="465" y1="225" x2="465" y2="260" stroke="#070" stroke-width="2"/>
+  <line x1="445" y1="260" x2="485" y2="260" stroke="#070" stroke-width="2"/>
+  <line x1="452" y1="267" x2="478" y2="267" stroke="#070" stroke-width="2"/>
+  <line x1="459" y1="274" x2="471" y2="274" stroke="#070" stroke-width="2"/>
+  <text x="465" y="292" text-anchor="middle" font-size="11" fill="#070">earth rod: PV frames, drum shell, retort, enclosure</text>
+
+  <!-- control box -->
+  <rect x="300" y="330" width="560" height="240" fill="#f9f9f9" stroke="#333" stroke-width="1.5" stroke-dasharray="6 3"/>
+  <text x="310" y="350" font-size="13" font-weight="bold">Control box (12 V DC, runs from its own 20 W panel + 12 V 7 Ah battery)</text>
+
+  <!-- PID -->
+  <rect x="320" y="370" width="150" height="70" fill="#fff" stroke="#333"/>
+  <text x="395" y="390" text-anchor="middle" font-size="12">PID controller</text>
+  <text x="395" y="405" text-anchor="middle" font-size="11">type K input, SSR output</text>
+  <text x="395" y="420" text-anchor="middle" font-size="11">setpoint 710 C (cavity)</text>
+  <text x="395" y="434" text-anchor="middle" font-size="11">12-24 V DC supply</text>
+  <line x1="395" y1="370" x2="395" y2="330" stroke="#333" stroke-width="1"/>
+  <line x1="395" y1="330" x2="600" y2="330" stroke="#333" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="600" y1="330" x2="600" y2="125" stroke="#333" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+  <text x="470" y="322" font-size="10" fill="#555">SSR drive (PWM 1-2 s)</text>
+
+  <!-- limit controller -->
+  <rect x="490" y="370" width="150" height="70" fill="#fff" stroke="#333"/>
+  <text x="565" y="390" text-anchor="middle" font-size="12">over-temp limit</text>
+  <text x="565" y="405" text-anchor="middle" font-size="11">2nd controller, TC3,</text>
+  <text x="565" y="420" text-anchor="middle" font-size="11">trips at 850 C, manual</text>
+  <text x="565" y="434" text-anchor="middle" font-size="11">reset, drops contactor</text>
+
+  <!-- hold timer / indicator -->
+  <rect x="660" y="370" width="180" height="70" fill="#fff" stroke="#333"/>
+  <text x="750" y="390" text-anchor="middle" font-size="12">TC2 bed-centre display</text>
+  <text x="750" y="405" text-anchor="middle" font-size="11">+ 2 h hold timer relay</text>
+  <text x="750" y="420" text-anchor="middle" font-size="11">(or operator stops the</text>
+  <text x="750" y="434" text-anchor="middle" font-size="11">heater by the clock)</text>
+
+  <!-- e-stop + contactor coil chain -->
+  <rect x="320" y="470" width="120" height="40" fill="#fdd" stroke="#900"/>
+  <text x="380" y="494" text-anchor="middle" font-size="12" fill="#900">EMERGENCY STOP</text>
+  <text x="455" y="494" font-size="11">in series with limit contact and hold timer -> contactor coil</text>
+  <line x1="440" y1="490" x2="465" y2="490" stroke="#333" stroke-width="1"/>
+  <line x1="465" y1="490" x2="465" y2="440" stroke="#333" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="465" y1="330" x2="465" y2="122" stroke="#333" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+
+  <!-- thermocouple inputs -->
+  <text x="320" y="540" font-size="11">TC1 -> PID   |   TC3 -> limit   |   TC2 -> display/timer   (all type K, 6 mm Inconel or stainless sheath, 300 mm)</text>
+  <text x="320" y="558" font-size="11">Small panel + battery only powers the controllers, display and contactor coil (about 5 W). No battery in the heater circuit.</text>
+
+  <!-- warning -->
+  <rect x="40" y="330" width="230" height="240" fill="#fff8e6" stroke="#c80" stroke-width="1.5"/>
+  <text x="155" y="352" text-anchor="middle" font-size="13" font-weight="bold" fill="#a60">Hazards on this circuit</text>
+  <text x="50" y="375" font-size="11">155 V DC open circuit: lethal, and DC</text>
+  <text x="50" y="390" font-size="11">arcs do not self-extinguish. Only the</text>
+  <text x="50" y="405" font-size="11">isolator and contactor may break the</text>
+  <text x="50" y="420" font-size="11">circuit under load; never pull MC4</text>
+  <text x="50" y="435" font-size="11">connectors or element terminals live.</text>
+  <text x="50" y="458" font-size="11">Isolator OFF and panels covered</text>
+  <text x="50" y="473" font-size="11">before any work on the element box.</text>
+  <text x="50" y="496" font-size="11">Alternative 2s3p layout: 84 V / 39 A,</text>
+  <text x="50" y="511" font-size="11">cold Voc 104 V, element 3.4 ohm,</text>
+  <text x="50" y="526" font-size="11">needs 60 A SSR + 10 mm2 cable;</text>
+  <text x="50" y="541" font-size="11">same batch performance (see model).</text>
+</svg>

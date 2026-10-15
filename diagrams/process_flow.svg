@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <title>From bone to filter: process flow</title>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#333"/></marker>
+  </defs>
+  <rect width="960" height="330" fill="#fff"/>
+  <text x="480" y="28" text-anchor="middle" font-size="18" font-weight="bold">From cattle bone to a working filter: only the charring step uses electricity</text>
+
+  <g stroke="#333" stroke-width="1.5">
+    <rect x="20"  y="70" width="130" height="90" rx="8" fill="#eef6ff"/>
+    <rect x="175" y="70" width="130" height="90" rx="8" fill="#eef6ff"/>
+    <rect x="330" y="70" width="150" height="90" rx="8" fill="#ffe5d0"/>
+    <rect x="505" y="70" width="130" height="90" rx="8" fill="#eef6ff"/>
+    <rect x="660" y="70" width="130" height="90" rx="8" fill="#eef6ff"/>
+    <rect x="815" y="70" width="130" height="90" rx="8" fill="#e6f7e6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="85" y="95" font-weight="bold">1. Collect, clean</text>
+    <text x="85" y="113" font-size="11">cattle bone from</text>
+    <text x="85" y="127" font-size="11">abattoir; scrape meat;</text>
+    <text x="85" y="141" font-size="11">boil if fatty</text>
+
+    <text x="240" y="95" font-weight="bold">2. Sun-dry, break</text>
+    <text x="240" y="113" font-size="11">1-2 weeks on racks;</text>
+    <text x="240" y="127" font-size="11">break to 20-50 mm;</text>
+    <text x="240" y="141" font-size="11">store dry (no smell)</text>
+
+    <text x="405" y="95" font-weight="bold">3. Char (this kiln)</text>
+    <text x="405" y="113" font-size="11">10 kg/batch, sealed retort,</text>
+    <text x="405" y="127" font-size="11">650 C (lab to confirm) 2 h,</text>
+    <text x="405" y="141" font-size="11">solar PV 3.3 kWp, ~7.6 kWh</text>
+
+    <text x="570" y="95" font-weight="bold">4. Cool, sort</text>
+    <text x="570" y="113" font-size="11">open next morning;</text>
+    <text x="570" y="127" font-size="11">keep black/brown,</text>
+    <text x="570" y="141" font-size="11">re-char soft pieces</text>
+
+    <text x="725" y="95" font-weight="bold">5. Crush, sieve, wash</text>
+    <text x="725" y="113" font-size="11">0.5-2 mm for filters;</text>
+    <text x="725" y="127" font-size="11">wash until clear,</text>
+    <text x="725" y="141" font-size="11">sun-dry, bag</text>
+
+    <text x="880" y="95" font-weight="bold">6. Filter (no power)</text>
+    <text x="880" y="113" font-size="11">bucket filter, ~8 kg char,</text>
+    <text x="880" y="127" font-size="11">gravity flow; test water</text>
+    <text x="880" y="141" font-size="11">every 3-6 months</text>
+  </g>
+  <g stroke="#333" stroke-width="1.5" marker-end="url(#a)">
+    <line x1="150" y1="115" x2="173" y2="115"/><line x1="305" y1="115" x2="328" y2="115"/><line x1="480" y1="115" x2="503" y2="115"/>
+    <line x1="635" y1="115" x2="658" y2="115"/><line x1="790" y1="115" x2="813" y2="115"/>
+  </g>
+
+  <!-- mass balance -->
+  <text x="20" y="200" font-weight="bold">Mass balance per batch (model assumptions, to be measured):</text>
+  <text x="20" y="222" font-size="12">10 kg dried bone in  ->  ~1 kg water vapour + ~2.6 kg pyrolysis gas and tar (flared)  ->  ~6.4 kg black/brown char  ->  after crushing ~60 % filter-grade grains (0.5-2 mm), ~40 % fines (sold as feed mineral or pelletised)</text>
+  <text x="20" y="250" font-weight="bold">Where the lab comes in:</text>
+  <text x="20" y="270" font-size="12">test batches at 450, 550 and 650 C -> standard defluoridation capacity (mg F/g), colour, pH and taste of treated water -> fix the setpoint -> only then produce for households.</text>
+  <text x="20" y="300" font-size="12" fill="#a00">Charring site: 50 m or more from houses, downwind, fenced. Pyrolysis gas is flammable and contains CO and ammonia: always flared, never vented into a room.</text>
+</svg>
